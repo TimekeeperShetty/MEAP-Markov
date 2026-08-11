@@ -4,7 +4,7 @@ A generative sequencer for the **MEAP** board (Mason's ESP32 Audio Prototyping S
 by Mason Mann) that improvises in **raag Hamir** using a first-order Markov chain, and
 synthesizes the result on-device with Mozzi.
 
-Everything runs on the ESP32 — the chain, the synthesis voice, the effects, and the
+Everything runs on the ESP32 - the chain, the synthesis voice, the effects, and the
 live controls. There is no host computer in the audio path.
 
 **Live hardware demo:**
