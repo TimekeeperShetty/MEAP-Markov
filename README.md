@@ -12,7 +12,7 @@ live controls. There is no host computer in the audio path.
 
 ## The generative model
 
-The chain is first-order over a nine-pitch set drawn from raag Hamir — MIDI 60, 62,
+The chain is first-order over a nine-pitch set drawn from raag Hamir: MIDI 60, 62,
 64, 65, 66, 67, 69, 71, 72, which is C D E F **F♯** G A B C. Both the natural and the
 sharp fourth are present, which is what gives Hamir its characteristic move.
 
@@ -33,7 +33,7 @@ divide through to get a per-row PDF, then accumulate left-to-right into
 `note_transition_cumulative`, a row-wise CDF.
 
 Sampling happens once per note in `updateControl()`, and is deliberately cheap enough
-to sit in a 128 Hz control callback — draw one uniform, walk the row, take the first
+to sit in a 128 Hz control callback - draw one uniform, walk the row, take the first
 bucket that covers it:
 
 ```c
